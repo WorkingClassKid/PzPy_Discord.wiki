@@ -3,7 +3,10 @@ To change the bot configuration, you need to edit the .env file.
 If you don't have any .env file, you can edit sample.env and rename it to .env
 
 # Bot Options
-BOT_LANGUAGE=fr
+## BOT_LANGUAGE (fr/en)
+Define the language used by the bot.
+
+**Default:** BOT_LANGUAGE=fr
 
 # Language directory
 LANGUAGE_DIR="/home/zserver/zomboidbot_dev/locales"
