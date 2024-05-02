@@ -1,6 +1,8 @@
-# Sample configuration file. Rename to ".env" and customise with your settings
+To change the bot configuration, you need to edit the .env file.
 
-# Language (en/fr)
+If you don't have any .env file, you can edit sample.env and rename it to .env
+
+# Bot Options
 BOT_LANGUAGE=fr
 
 # Language directory
