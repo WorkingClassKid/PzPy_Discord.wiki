@@ -48,21 +48,25 @@ The token for your discord bot
 
 **Default:** CHANNEL=""
 
+### The notifications for the above channel
+JOINS=True
+DISCONNECTS=True
+DEATHS=True
+PERKS=True
+CREATECHAR=True
+
 ## ADMIN_LOGS
 Set to "True" if you want Admin logs to be sent to the channel below.
 These logs give info about what players are doing and could be useful for server admins
 
 **Default:** ADMIN_LOGS="False"
 
-# The id for the channel that you want admin/other logs to be sent to
-ADMIN_CHANNEL="1235014653059272816"
+## ADMIN_CHANNEL
+The id for the channel that you want admin/other logs to be sent to
 
-# The notifications for the above channel
-JOINS=True
-DISCONNECTS=True
-DEATHS=True
-PERKS=True
-CREATECHAR=True
+**Default:** ADMIN_CHANNEL=""
+
+
 
 # RCON Host
 RCON_HOST="localhost"
