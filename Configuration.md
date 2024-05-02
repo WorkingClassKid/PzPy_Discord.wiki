@@ -28,23 +28,31 @@ Show timestamp on discord
 
 **Default:** SHOW_TIMESTAMP=no
 
-# Embed for chat (yes/no)
-EMBED_CHAT=no
+## EMBED_CHAT
+Embed for chat 
 
-# The token for your discord bot
-DISCORD_TOKEN="MTA2NjgwMTg5MjE5MTEwOTE0MA.GYUjHv.nnO1uzJJWRD9t9FrkC2Zb6lRj6XIqS5uVbYYG8"
+**Possible Value:** 
+- yes
+- no
+**Default:**  EMBED_CHAT=no
 
-# The id for the channel you want notifications and chat
-# If this is a channel name it will use the first channel it finds
-# matching that name, or it can be the discord channel ID which
-# you can get by right clicking on the channel -> copy ID
-# or from the channel link, e.g: https://discord.com/channels/<server_id>/<channel_id>
-CHANNEL="1234982577123885176"
+## DISCORD_TOKEN
+The token for your discord bot
 
-# Set to "True" if you want Admin logs to be sent to the channel below.
-# These logs give info about what players are doing and could be useful for server admins
-# Defaults to False unless this is set to True
-ADMIN_LOGS="False"
+**Default:** DISCORD_TOKEN=""
+
+## CHANNEL
+ The id for the channel you want notifications and chat.
+ If this is a channel name it will use the first channel it finds matching that name, or it can be the discord channel ID which
+ you can get by right clicking on the channel -> copy ID or from the channel link, e.g: https://discord.com/channels/<server_id>/<channel_id>
+
+**Default:** CHANNEL=""
+
+## ADMIN_LOGS
+Set to "True" if you want Admin logs to be sent to the channel below.
+These logs give info about what players are doing and could be useful for server admins
+
+**Default:** ADMIN_LOGS="False"
 
 # The id for the channel that you want admin/other logs to be sent to
 ADMIN_CHANNEL="1235014653059272816"
