@@ -19,8 +19,14 @@ Define where the translations are stored
 
 **Default:** LANGUAGE_DIR=""
 
-# Show timestamp on discord (yes/no)
-SHOW_TIMESTAMP=no
+## SHOW_TIMESTAMP
+Show timestamp on discord
+
+**Possible Value:** 
+- yes
+- no
+
+**Default:** SHOW_TIMESTAMP=no
 
 # Embed for chat (yes/no)
 EMBED_CHAT=no
