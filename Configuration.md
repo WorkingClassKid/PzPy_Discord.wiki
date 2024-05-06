@@ -34,6 +34,7 @@ Embed for chat
 **Possible Value:** 
 - yes
 - no
+
 **Default:**  EMBED_CHAT=no
 
 ## DISCORD_TOKEN
