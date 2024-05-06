@@ -68,18 +68,26 @@ The id for the channel that you want admin/other logs to be sent to
 
 
 
-# RCON Host
-RCON_HOST="localhost"
+## RCON_HOST
+Host to connect to rcon
 
-# The password for rcon on the server (used to relay chat from discord to game)
-RCON_PASSWORD="IHQit01962"
+**Default:** RCON_HOST="localhost"
 
+## RCON_PASSWORD
+The password for rcon on the server (used to relay chat from discord to game)
+
+**Default:** RCON_PASSWORD
+
+## RCON_PORT
 # The port to use for the rcon connection, default is 27015
-RCON_PORT=27015
 
-# Path to Project Zomboid Logs folder
-# Leave empty to try default paths
-LOGS_PATH="/home/zserver/Zomboid/Logs"
+**Default:** RCON_PORT=27015
+
+## LOGS_PATH
+Path to Project Zomboid Logs folder
+Leave empty to try default paths
+
+**Default:**LOGS_PATH="/home/zserver/Zomboid/Logs"
 
 # Path to the project zomboid maps folder
 # leave empty to try the default paths
