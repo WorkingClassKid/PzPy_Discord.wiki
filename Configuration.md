@@ -1,3 +1,5 @@
+**UPDATED FOR VERSION: 0.0.1 (stable)**
+
 To change the bot configuration, you need to edit the .env file.
 
 If you don't have any .env file, you can edit sample.env and rename it to .env
