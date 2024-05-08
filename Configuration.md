@@ -87,14 +87,19 @@ The password for rcon on the server (used to relay chat from discord to game)
 ## LOGS_PATH
 Path to Project Zomboid Logs folder
 Leave empty to try default paths
+e.g. /home/zserver/Zomboid/Logs
 
-**Default:**LOGS_PATH="/home/zserver/Zomboid/Logs"
+**Default:** LOGS_PATH=""
 
-# Path to the project zomboid maps folder
-# leave empty to try the default paths
-MAPS_PATH=""
+## MAPS_PATH
+Path to the project zomboid maps folder
+leave empty to try the default paths
 
-# Path to the project zomboid saves folder
-# leave empty to try the default paths
-# i.e. ~/Zomboid/Saves/Multiplayer/server_name
-SAVES_PATH="/home/zserver/Zomboid/Saves/Multiplayer/servertest"
+**Default:** MAPS_PATH=""
+
+## SAVES_PATH
+Path to the project zomboid saves folder
+leave empty to try the default paths
+e.g. /home/zserver/Zomboid/Saves/Multiplayer/servertest
+
+**Default:** SAVES_PATH=""
