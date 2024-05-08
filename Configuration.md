@@ -80,7 +80,7 @@ The password for rcon on the server (used to relay chat from discord to game)
 **Default:** RCON_PASSWORD
 
 ## RCON_PORT
-# The port to use for the rcon connection, default is 27015
+The port to use for the rcon connection, default is 27015
 
 **Default:** RCON_PORT=27015
 
