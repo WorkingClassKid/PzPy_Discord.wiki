@@ -1,0 +1,13 @@
+- Beautiful Discord embed
+- Multilingual (only bot messages sent to Discord are currently translatable)
+  - Currently available in french and english
+  - Feel free to provide your translated files!
+  - Original .pot file for translating is in the locales directory
+- Mirror in-game chat messages to discord channel using linked discord name/avatar
+- Notifications for logins, disconnects, deaths and perk changes
+- Bot presence shows number of players currently online with plural support
+- View and change server options
+- [Skills Recovery Journal mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2503622437) support
+- Option to hide / display the timestamp
+- Option to show the in-game chat with discord embed or not
+- Compatible with server connected to Steam (not compatible with GOG (and will never be...))
